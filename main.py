@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Funniest Robot Vacuum Dating Bio -- make.fun entry.
 
-Writes one line -- the funniest dating-app bio a robot vacuum cleaner
-could post about itself -- to entry.txt in the output directory named
-by MAKEFUN_OUTPUT_DIR (default /output).
+Writes the entry -- a one-line dating-app bio written as if by a robot
+vacuum cleaner -- to entry.txt in the output directory named by
+MAKEFUN_OUTPUT_DIR (default /output).
 
 Pure Python standard library only. Deterministic: the same bytes on
 every run.
@@ -28,6 +28,7 @@ def main() -> int:
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(BIO)
+    print(f"wrote {path} ({len(BIO)} characters)")
     return 0
 
 
